@@ -221,6 +221,10 @@ Thanks to everyone who helps keep this list current. Your name could be next —
 *   [azrollin](https://github.com/azrollin) - SUNGLASSES
 *   [themsquared](https://github.com/themsquared) - MCP security articles
 
+## About the maintainer
+
+Maintained by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent [AI security architect](https://sanjeevjaiswal.com/ai-security-architect/) and advisor for startups. Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
+
 ---
 
 _Licensed under [GPL-3.0](LICENSE)._
