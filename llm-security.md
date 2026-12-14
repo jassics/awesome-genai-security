@@ -81,6 +81,7 @@ Core model- and prompt-level risk: jailbreaks, prompt injection, model theft, tr
 6. [Trylon Gateway](https://github.com/trylonai/gateway) - Self-hosted open-source AI firewall/proxy applying custom guardrails (prompt-injection defense, PII redaction).
 7. [Bifrost AI Gateway](https://github.com/maximhq/bifrost) - High-performance open-source AI gateway unifying 20+ LLM providers with governance and policy enforcement.
 8. [SUNGLASSES](https://github.com/sunglasses-dev/sunglasses) - Open source input firewall for AI agents that runs locally and scans text and files for prompt injection, credential leaks and data exfiltration with 1,554 patterns across 118 categories; it also runs as an MCP server.
+9. [au-health-ndis-ai-privacy](https://github.com/jeremy665/au-health-ndis-ai-privacy) - Zero-dependency MIT Node.js CLI and ES module for pre-inference Australian Medicare/IHI/NDIS PII redaction and deterministic Privacy Act 1988 (APP 3, APP 8, APP 1.7-1.9) and TGA SaMD red-line guardrails (exits code 2 on policy block).
 
 ## Attacks, Breaches & Incidents
 1. [Policy Puppetry: Universal Jailbreak Bypassing All Major LLMs (Apr 2025)](https://www.hiddenlayer.com/research/novel-universal-bypass-for-all-major-llms) - HiddenLayer disclosed a single transferable prompt that bypasses safety guardrails across OpenAI, Google, Anthropic, Meta, DeepSeek, and others.
