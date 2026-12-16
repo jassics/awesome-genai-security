@@ -82,6 +82,7 @@ The OWASP Agentic Top 10 for 2026 identifies 10 critical risk categories for aut
 8. [AI-Infra-Guard (Tencent Zhuque Lab)](https://github.com/Tencent/AI-Infra-Guard) - Multi-layer AI red-teaming platform: Agent Scan for agent-workflow misconfigurations, MCP/Agent-Skill scanning across 14 risk categories, AI-infra CVE fingerprinting for 146+ components, and multi-turn LLM jailbreak evaluation.
 9. [Persona Guardrail (Pal et al., 2026)](https://arxiv.org/abs/2610.03434) - Production-grade runtime guardrail enforcing explicit functional boundaries; blocks actions outside agent's intended scope; PAGE benchmark for evaluation.
 10. [Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges Survey (Chhabra et al., 2025)](https://arxiv.org/abs/2510.23883) - Comprehensive survey paper linking attacks to defenses and evaluation methods for LLM-based agentic systems.
+11. [FinShield](https://github.com/finogeeks/finsafe) - Drop-in, OS-enforced sandboxing for existing AI agents, built around zero trust, zero rewrites and low latency.
 
 ## Attacks, Breaches & Incidents
 
