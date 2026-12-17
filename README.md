@@ -98,6 +98,7 @@ General GenAI security tutorials and career material. Attack-specific blogs/arti
 11. [DeepLearning.AI: Safe and Reliable AI via Guardrails](https://www.deeplearning.ai/courses/safe-and-reliable-ai-via-guardrails/) - Moving LLM apps to production with runtime guardrail controls.
 12. [DeepLearning.AI: Quality and Safety for LLM Applications](https://www.deeplearning.ai/courses/quality-safety-llm-applications/) - Evaluating and monitoring LLM app safety/security in production.
 13. [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) - Free course on building and deploying AI agents; useful foundation before threat-modeling agentic systems.
+14. [AIDAN: AI Security (ASC)](https://aidan.agentcat.app/tracks/ASC?lang=en) - Free course book (online and PDF) and free daily practice quizzes covering LLM and agent security topics including threat modeling, direct and indirect prompt injection, data protection, minimizing tool permissions, red teaming, and incident response, with an optional paid exam.
 
 ## Study Plans, Roadmaps & Interview Prep
 Structured paths for going from "interested in AI security" to job-ready.
