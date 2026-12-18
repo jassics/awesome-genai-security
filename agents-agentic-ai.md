@@ -83,6 +83,8 @@ The OWASP Agentic Top 10 for 2026 identifies 10 critical risk categories for aut
 9. [Persona Guardrail (Pal et al., 2026)](https://arxiv.org/abs/2610.03434) - Production-grade runtime guardrail enforcing explicit functional boundaries; blocks actions outside agent's intended scope; PAGE benchmark for evaluation.
 10. [Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges Survey (Chhabra et al., 2025)](https://arxiv.org/abs/2510.23883) - Comprehensive survey paper linking attacks to defenses and evaluation methods for LLM-based agentic systems.
 
+11. [AgentLeak](https://github.com/yagobski/agentleak) - Open-source benchmark and privacy-testing tool for leakage across internal channels in multi-agent LLM systems (7 channels, 1,000 scenarios, 4,979 traces); IEEE Access paper: https://doi.org/10.1109/ACCESS.2026.3704541.
+
 ## Attacks, Breaches & Incidents
 
 ### Case Study: Anthropic Disrupts State-Scale AI-Orchestrated Espionage (Nov 2025)
