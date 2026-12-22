@@ -98,6 +98,7 @@ General GenAI security tutorials and career material. Attack-specific blogs/arti
 11. [DeepLearning.AI: Safe and Reliable AI via Guardrails](https://www.deeplearning.ai/courses/safe-and-reliable-ai-via-guardrails/) - Moving LLM apps to production with runtime guardrail controls.
 12. [DeepLearning.AI: Quality and Safety for LLM Applications](https://www.deeplearning.ai/courses/quality-safety-llm-applications/) - Evaluating and monitoring LLM app safety/security in production.
 13. [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) - Free course on building and deploying AI agents; useful foundation before threat-modeling agentic systems.
+14. [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch) - Free hands-on Python labs covering tool authorization, execution evidence, state verification, retries, and incomplete observations.
 
 ## Study Plans, Roadmaps & Interview Prep
 Structured paths for going from "interested in AI security" to job-ready.
@@ -220,6 +221,7 @@ Thanks to everyone who helps keep this list current. Your name could be next —
 *   [roli-lpci](https://github.com/roli-lpci) - hermes-jailbench
 *   [azrollin](https://github.com/azrollin) - SUNGLASSES
 *   [themsquared](https://github.com/themsquared) - MCP security articles
+*   [MonikaDvorackova](https://github.com/MonikaDvorackova) - AI Agent Reliability from Scratch
 
 ## About the maintainer
 
