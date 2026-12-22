@@ -56,6 +56,7 @@ Cross-cutting material that doesn't belong to a single category — books, cours
 8. [Not with a Bug, But with a Sticker - Ram Shankar Siva Kumar & Hyrum Anderson](https://www.goodreads.com/book/show/63079484-not-with-a-bug-but-with-a-sticker)
 9. [Generative AI Security - Ken Huang, Yang Wang (Springer)](https://link.springer.com/book/10.1007/978-3-031-54252-7)
 10. [Adversarial AI Attacks, Mitigations, and Defense Strategies - John Sotiropoulos (Packt)](https://www.packtpub.com/en-us/product/adversarial-ai-attacks-mitigations-and-defense-strategies-9781801300568)
+11. [AI Agent Security: A Field Manual by Shugo Nozaki](https://leanpub.com/agent-security) - Paid field manual (minimum $0.99, English/Japanese) mapping agent threats to controls, requirements and verification tests, including prompt injection, agent identity, egress allowlists and MCP supply-chain pinning.
 
 ## AI Security Videos & Podcasts
 1. [Intro to LLM Security - WhyLabs](https://www.youtube.com/watch?v=dj1H4g4YSlU)
@@ -220,6 +221,7 @@ Thanks to everyone who helps keep this list current. Your name could be next —
 *   [roli-lpci](https://github.com/roli-lpci) - hermes-jailbench
 *   [azrollin](https://github.com/azrollin) - SUNGLASSES
 *   [themsquared](https://github.com/themsquared) - MCP security articles
+*   [0xshugo](https://github.com/0xshugo) - AI Agent Security: A Field Manual
 
 ## About the maintainer
 
