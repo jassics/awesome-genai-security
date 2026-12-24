@@ -23,6 +23,7 @@ Retrieval pipeline risk: vector-DB access control, embedding/index poisoning, an
 1. [Vectra AI](https://github.com/deepset-ai/haystack) via [Haystack](https://haystack.deepset.ai/) - Open-source RAG framework with document-level access-control support to prevent permission bleed through retrieval.
 2. [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall) - Meta's guardrail framework including a `PromptGuard` scanner usable to sanitize retrieved/injected context before it reaches the LLM.
 3. [Vigil](https://github.com/deadbits/vigil-llm) - Also detects injection payloads embedded in retrieved documents, not just direct prompts.
+4. [Sophon MCP (`sophon-mcp`)](https://github.com/Sophon-LLC/sophon-mcp) - Read-only, zero-dependency MIT MCP server and 25-fixture diagnostic suite for auditing PDFs offline before RAG ingestion to detect text left underneath visual black-box redactions, hidden annotations, and residual `/Info` or XMP metadata that would otherwise leak into vector stores.
 
 Most other RAG defenses today are standard data-access-control practice (vector-DB IAM, row-level security) plus the [LLM Security guardrails/tools](llm-security.md#tools) applied to retrieved context. Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
