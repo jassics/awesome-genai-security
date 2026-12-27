@@ -71,6 +71,7 @@ Core model- and prompt-level risk: jailbreaks, prompt injection, model theft, tr
 8. [Sentinel Scan](https://github.com/Ventrova/sentinel-scan-cli) - CLI for authorized LLM red-team audits: prompt injection, jailbreak, and data-leak probes with a scored report.
 9. [hermes-jailbench](https://github.com/hermes-labs-ai/hermes-jailbench) - Zero-LLM deterministic jailbreak regression benchmark: repeatable battery of known-pattern attacks against an LLM endpoint, scored refusal/partial/compliance; single-turn, responsible-use.
 10. [PentestGPT - Automated Penetration Testing (GreyDGL)](https://github.com/GreyDGL/PentestGPT) - LLM-empowered agent that automates and guides traditional penetration-testing workflows - AI as the attacker's tool rather than the target; see the [accompanying paper](https://arxiv.org/abs/2308.06782).
+11. [p07check](https://github.com/xuxu298/p07check) - Single-file Python script (standard library only, MIT) that sends 69 prompt-injection attacks to a chatbot endpoint you own and reports which ones got through.
 
 ### Guardrails & Firewalls
 1. [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Input/output validation for LLMs.
