@@ -102,7 +102,7 @@ See also [GenAI Security Attacks, Breaches & Incidents](README.md#genai-security
 2. [Prompt Airlines](https://promptairlines.com/) - AI security challenges, CTF style.
 3. [OWASP WrongSecrets](https://owasp.org/www-project-wrongsecrets/) - Includes an LLM/AI secrets-leakage challenge.
 4. [Huntr.com](https://huntr.com/) - World's first bug bounty platform for AI/ML.
-5. [HackAPrompt](https://www.aicrowd.com/challenges/hackaprompt-2023) - Prompt hacking competition.
+5. [HackAPrompt](https://www.hackaprompt.com/) - Prompt hacking competition, now in its 2.0 edition ([2023 results paper](https://arxiv.org/abs/2311.16119)).
 6. [AI Goat](https://github.com/dhammon/ai-goat) - Vulnerable LLM CTF built on AWS.
 7. [PortSwigger Web Security Academy: Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - Free official hands-on labs on exploiting LLM APIs, excessive agency, and prompt injection.
 8. [Vulnerable LLM apps (GitHub topic)](https://github.com/topics/vulnerable-llm) - Index of intentionally vulnerable LLM apps to practice on.

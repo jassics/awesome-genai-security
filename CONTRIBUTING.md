@@ -52,6 +52,6 @@ Please keep it **high quality and relevant** — this is a curated list, not a l
 
 ## Reporting issues
 
-Broken link, outdated resource, or a suggestion? Open an [issue](../../issues).
+Broken link, outdated resource, or a suggestion? Open an [issue](https://github.com/jassics/awesome-genai-security/issues).
 
 By contributing, you agree that your contributions are licensed under the repository's [GPL-3.0 License](LICENSE).

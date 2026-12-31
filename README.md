@@ -65,13 +65,12 @@ Cross-cutting material that doesn't belong to a single category — books, cours
 1. [Intro to LLM Security - WhyLabs](https://www.youtube.com/watch?v=dj1H4g4YSlU)
 2. [OWASP Top 10 for LLM Applications Explained - OWASP](https://www.youtube.com/watch?v=engR9tYSsug)
 3. [Hacking LLMs and Prompt Injection - LiveOverflow](https://www.youtube.com/watch?v=Sv5OLj2nVAQ)
-4. [AI Red Teaming - DEFCON AI Village](https://www.youtube.com/watch?v=JCRoFMHjLng)
-5. [Securing LLM Applications - SANS Institute](https://www.youtube.com/watch?v=gcnWoR5eJQQ)
-6. [How Do Large Language Models Work? | LLM Architecture Explained](https://youtu.be/klcCPgbn3GM)
-7. [Agentic ProbLLMs: Exploiting AI Computer-Use and Coding Agents - Johann Rehberger (39C3)](https://media.ccc.de/v/39c3-agentic-probllms-exploiting-ai-computer-use-and-coding-agents) - Live exploitation of coding and computer-use agents.
-8. [New Important Instructions: Real-World Exploits in LLM Apps - Johann Rehberger (37C3)](https://media.ccc.de/v/37c3-12292-new_important_instructions) - The classic talk on indirect prompt injection and data exfiltration.
-9. [Software Is Changing (Again) - Andrej Karpathy (YC AI Startup School)](https://www.youtube.com/watch?v=LCEmiRjPEtQ) - "Software 3.0" and partial-autonomy agents; useful context for securing them.
-10. [Black Hat (YouTube)](https://www.youtube.com/@BlackHatOfficialYT) - Briefings, including a growing set of agent and MCP exploitation talks.
+4. [DEF CON AI Village (YouTube channel)](https://www.youtube.com/@aivillage) - Talks from the AI Village, including AI red teaming.
+5. [How Do Large Language Models Work? | LLM Architecture Explained](https://youtu.be/klcCPgbn3GM)
+6. [Agentic ProbLLMs: Exploiting AI Computer-Use and Coding Agents - Johann Rehberger (39C3)](https://media.ccc.de/v/39c3-agentic-probllms-exploiting-ai-computer-use-and-coding-agents) - Live exploitation of coding and computer-use agents.
+7. [New Important Instructions: Real-World Exploits in LLM Apps - Johann Rehberger (37C3)](https://media.ccc.de/v/37c3-12292-new_important_instructions) - The classic talk on indirect prompt injection and data exfiltration.
+8. [Software Is Changing (Again) - Andrej Karpathy (YC AI Startup School)](https://www.youtube.com/watch?v=LCEmiRjPEtQ) - "Software 3.0" and partial-autonomy agents; useful context for securing them.
+9. [Black Hat (YouTube)](https://www.youtube.com/@BlackHatOfficialYT) - Briefings, including a growing set of agent and MCP exploitation talks.
 
 ### Podcasts
 1. [The MLSecOps Podcast](https://mlsecops.com/podcast) - Practitioner conversations on securing ML pipelines, LLM apps, and AI agents.
