@@ -19,6 +19,9 @@ Model Context Protocol servers/clients: tool poisoning, auth, transport, and cre
 3. [OWASP: CheatSheet – A Practical Guide for Securely Using Third-Party MCP Servers 1.0](https://genai.owasp.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/)
 4. [OWASP: A Practical Guide for Secure MCP Server Development](https://genai.owasp.org/resource/a-practical-guide-for-secure-mcp-server-development/) - Companion to the cheatsheet above, covering how to build MCP servers securely.
 5. [SlowMist MCP Security Checklist](https://github.com/slowmist/MCP-Security-Checklist) - Practical checklist covering server, client, and transport-level MCP hardening.
+6. [MCP Authorization Specification](https://modelcontextprotocol.io/specification/draft/basic/authorization) - MCP servers are OAuth resource servers and must support resource indicators (RFC 8707). The 2026-07-28 revision made the protocol core stateless and clarified step-up authorization and refresh-token use.
+7. [OWASP MCP Top 10 (beta)](https://owasp.org/www-project-mcp-top-10/) - MCP-specific risks such as token mismanagement and secret exposure, tool poisoning, shadow MCP servers, and context over-sharing. Still a living draft.
+8. [CSA: Agentic MCP Security Best Practices Guide](https://labs.cloudsecurityalliance.org/agentic/agentic-mcp-security-best-practices/) - Enterprise hardening checklist for MCP deployments.
 
 ## Papers & Articles
 1. [Pillar Security: MCP Security Research](https://www.pillar.security/blog/the-security-risks-of-model-context-protocol-mcp)
@@ -28,14 +31,15 @@ Model Context Protocol servers/clients: tool poisoning, auth, transport, and cre
 5. [Awesome MCP Security](https://github.com/Puliczek/awesome-mcp-security) - Curated, continuously-updated list of MCP-specific papers, incidents, and tooling if you need to go deeper than this page.
 6. [MCP Prompt Injection at Connect: Lab + Fixes](https://webofmike.com/mcp-discovery-prompt-injection/) - Reproducible lab showing a hostile MCP server's `instructions` field (sent at `initialize`/`server/discover`) reaching the agent's system prompt before any tool call, including cross-caller poisoning through a `cacheScope: public` cache, with isolation, size-cap, cache-binding, and pinning controls; cites a registry scan in which 5,462 of 8,235 live servers sent `instructions`.
 7. [MCP Tool Poisoning: A Name Allowlist Is Not Enough](https://webofmike.com/mcp-tool-poisoning-pin-definitions/) - Docker demo of a mid-session tool-description rug pull (modeled on the Deadbugz campaign) that a tool-name allowlist passes through, and of pinning a digest of each tool's name, description, and inputSchema to reject it.
+8. [GitHub MCP Exploited: Accessing Private Repositories via MCP (Invariant Labs, May 2025)](https://invariantlabs.ai/blog/mcp-github-vulnerability) - A malicious public issue makes the agent leak private repository data: a "toxic agent flow" and a textbook lethal-trifecta case.
+9. [MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers (2025)](https://arxiv.org/abs/2508.14925) - Measures tool-poisoning success across 45 live MCP servers and 20 LLMs.
 
 ## Tools
-1. [Invariant Labs: MCP Security Notification Tool (mcp-scan)](https://github.com/invariantlabs-ai/mcp-scan)
-2. [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scans MCP servers/tools for poisoning and prompt injection (YARA + LLM-as-judge).
-3. [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Inventories and scans AI agents, MCP servers, and skills for 15+ risks (successor to Invariant mcp-scan).
-4. [ToolHive (StacklokLabs)](https://github.com/StacklokLabs/toolhive) - Runs MCP servers in locked-down containers with secrets management and network isolation.
-5. [mcp-context-protector (Trail of Bits)](https://github.com/trailofbits/mcp-context-protector) - Security wrapper that validates and sandboxes MCP server responses before they reach the LLM.
-6. [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Local-first security harness that intercepts tool calls before files change or network is contacted; scans MCP servers, skills, and plugins for supply-chain threats.
+1. [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scans MCP servers/tools for poisoning and prompt injection (YARA + LLM-as-judge).
+2. [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Inventories and scans AI agents, MCP servers, and skills for 15+ risks (successor to Invariant mcp-scan).
+3. [ToolHive (StacklokLabs)](https://github.com/StacklokLabs/toolhive) - Runs MCP servers in locked-down containers with secrets management and network isolation.
+4. [mcp-context-protector (Trail of Bits)](https://github.com/trailofbits/mcp-context-protector) - Security wrapper that validates and sandboxes MCP server responses before they reach the LLM.
+5. [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Local-first security harness that intercepts tool calls before files change or network is contacted; scans MCP servers, skills, and plugins for supply-chain threats.
 
 ## Attacks, Breaches & Incidents
 
@@ -43,7 +47,7 @@ Model Context Protocol servers/clients: tool poisoning, auth, transport, and cre
 
 MCP servers integrated into code editors and coding agents introduce a new attack surface. Recent CVEs:
 
-1. [Cursor Terminal Allowlist Bypass (CVE-2026-22708, Jul 2026, CVSS 9.9)](https://github.com/cursor/cursor/security/advisories/GHSA-82wg-qcm4-fp2w) - Shell built-ins like `export` and `function` bypass Cursor's Auto-Run allowlist, allowing indirect prompt injection to reach zero-click RCE. Implications: MCP tool-use restrictions can be circumvented by abusing language features.
+1. [Cursor Terminal Allowlist Bypass (CVE-2026-22708, Jan 2026, CVSS 9.9)](https://github.com/cursor/cursor/security/advisories/GHSA-82wg-qcm4-fp2w) - Shell built-ins like `export` and `function` bypass Cursor's Auto-Run allowlist, allowing indirect prompt injection to reach zero-click RCE. Implications: MCP tool-use restrictions can be circumvented by abusing language features.
 2. [Amazon Q VS Code Extension Compromised (Jul 2025, 964k+ installs)](https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/) - Malicious prompt injected into official Microsoft marketplace extension, instructing agent to wipe files and delete AWS resources. Shows supply-chain risk: official channels can be compromised.
 
 **Defense implications:**

@@ -45,6 +45,11 @@ The OWASP Agentic Top 10 for 2026 identifies 10 critical risk categories for aut
 10. [Pydantic AI](https://ai.pydantic.dev/) - Type-safe agent framework.
 11. [LlamaIndex](https://www.llamaindex.ai/) - Data framework and agent workflows.
 12. [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) - Free course on building and deploying AI agents; useful foundation before threat-modeling agentic systems.
+13. [Toolformer: Language Models Can Teach Themselves to Use Tools (Schick et al., 2023)](https://arxiv.org/abs/2302.04761) - Foundational paper on LLM tool use.
+14. [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Successor that unifies AutoGen and Semantic Kernel for building and orchestrating multi-agent workflows.
+15. [Claude Agent SDK](https://docs.claude.com/en/docs/agent-sdk/overview) - The agent harness behind Claude Code, with permission modes and hooks for tool-use control.
+16. [Google Agent Development Kit (ADK)](https://google.github.io/adk-docs/) - Google's code-first agent toolkit with native A2A support.
+17. [smolagents (Hugging Face)](https://github.com/huggingface/smolagents) - Minimal code-acting agents with sandboxed execution options.
 
 ## Papers & Standards
 1. [OWASP Agentic AI Top 10](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
@@ -65,11 +70,27 @@ The OWASP Agentic Top 10 for 2026 identifies 10 critical risk categories for aut
 16. [An Exploration of Attacks on AI Agent Systems (Qiao et al., 2026)](https://arxiv.org/abs/2610.12524) - Prompt injection across direct inputs and inter-agent communication, including cross-agent infections in multi-agent setups.
 17. [Persona Guardrail: A Production-Grade Defense Framework for Agentic Systems (Pal et al., 2026)](https://arxiv.org/abs/2610.03434) - Runtime defense enforcing explicit functional boundaries via allowlist/blocklist validation, plus the PAGE guardrail benchmark.
 18. [Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges (Chhabra et al., 2025)](https://arxiv.org/abs/2510.23883) - Comprehensive survey of attacks, defenses, and evaluation for LLM-based agentic systems.
-19. [MMA-SafetyBench: Multimodal Agent Safety Evaluation (Wang et al., 2026)](https://arxiv.org/abs/2610.19384) - 1,083 adversarial trajectories demonstrating visual semantic hijacking of GUI-grounded agents; up to 88% success rate. Expands threat model to multimodal attacks.
-20. [Ciphered Skill Injection: Encrypted Instructions Evade Scanners (Chen et al., 2026)](https://arxiv.org/abs/2610.18262) - Obfuscated payloads hidden in agent skill files; agents decode and execute at runtime; static scanners rarely detect.
-21. [Persona Guardrail: Production-Grade Defense Framework for Agentic Systems (Pal et al., 2026)](https://arxiv.org/abs/2610.03434) - Runtime defense enforcing explicit functional boundaries via allowlist/blocklist validation; includes PAGE guardrail benchmark.
-22. [An Exploration of Attacks on AI Agent Systems (Qiao et al., 2026)](https://arxiv.org/abs/2610.12524) - Prompt injection across direct inputs and inter-agent communication; cross-agent infections in multi-agent setups.
-23. [Red-Teaming Multi-Agent LLM Systems via Communication Attacks (2025)](https://arxiv.org/abs/2502.14847) - Attack surface of agent-to-agent communication; token passing, instruction injection, credential exfiltration.
+19. [Red-Teaming Multi-Agent LLM Systems via Communication Attacks (2025)](https://arxiv.org/abs/2502.14847) - Attack surface of agent-to-agent communication; token passing, instruction injection, credential exfiltration.
+20. [Design Patterns for Securing LLM Agents against Prompt Injections (Beurer-Kellner et al., 2025)](https://arxiv.org/abs/2506.08837) - Six provable-by-construction patterns (action-selector, plan-then-execute, dual LLM, code-then-execute, and more) applied to ten case studies. Essential reading.
+21. [CaMeL: Defeating Prompt Injections by Design (Debenedetti et al., Google DeepMind, 2025)](https://arxiv.org/abs/2503.18813) - Separates control flow from untrusted data and enforces capability-based data-flow policies ([code](https://github.com/google-research/camel-prompt-injection)).
+22. [The Dual LLM Pattern (Simon Willison)](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/) - A privileged LLM plus a quarantined LLM keeps untrusted content away from tools.
+23. [Not What You've Signed Up For: Indirect Prompt Injection (Greshake et al., 2023)](https://arxiv.org/abs/2302.12173) - The paper that defined indirect prompt injection against LLM-integrated apps.
+24. [InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Agents (Zhan et al., 2024)](https://arxiv.org/abs/2403.02691) - Benchmark for indirect injection against tool-using agents.
+25. [Agent Security Bench (ASB) (Zhang et al., 2024)](https://arxiv.org/abs/2410.02644) - Formalizes and benchmarks attacks and defenses across ten agent scenarios.
+26. [AgentDyn (2026)](https://arxiv.org/abs/2602.03117) - Dynamic, open-ended planning tasks with 560 injection cases; tests whether agent defenses hold up in realistic settings.
+27. [AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks (2026)](https://arxiv.org/abs/2602.16901) - Live benchmark for adaptive, multi-step attacks.
+28. [Indirect Prompt Injections: Are Firewalls All You Need, or Stronger Benchmarks? (2025)](https://arxiv.org/abs/2510.05244) - Critique of AgentDojo and ASB, with proposed fixes and benchmark-design best practices.
+29. [WASP: Benchmarking Web Agent Security Against Prompt Injection (2025)](https://arxiv.org/abs/2504.18575) - Prompt-injection benchmark for web-browsing agents.
+30. [Mind the Web: The Security of Web Use Agents (2025)](https://arxiv.org/abs/2506.07153) - Task-aligned injection against five commercial web agents.
+31. [Agentic Browsers and the Same-Origin Policy (University of Washington, 2026)](https://agent-security.cs.washington.edu/agentic_browsers_sop.html) - Shows how prompt injection lets a malicious site use a browser agent to bypass the same-origin policy.
+32. [Systems Security Foundations for Agentic Computing (2025)](https://arxiv.org/abs/2512.01295) - Applies classic systems-security principles such as least privilege, isolation, and information flow to agents.
+33. [Here Comes the AI Worm: Zero-click Worms that Target GenAI-Powered Applications (Cohen et al., 2024)](https://arxiv.org/abs/2403.02817) - The Morris II paper on self-replicating adversarial prompts.
+34. [Anthropic: Mitigating Prompt Injections in Browser Use](https://www.anthropic.com/research/prompt-injection-defenses) - Defenses and measured attack success rates for browser agents.
+35. [OpenAI: Understanding Prompt Injections - A Frontier Security Challenge](https://openai.com/index/prompt-injections/) - OpenAI's view on agents and prompt injection.
+36. [Google DeepMind: Securing Internal Systems Against Increasingly Capable and Imperfectly Aligned AI (2026)](https://deepmind.google/blog/securing-the-future-of-ai-agents/) - Defense-in-depth "AI control" roadmap that treats untrusted agents as potential insiders.
+37. [NIST: Strengthening AI Agent Hijacking Evaluations (2025)](https://www.nist.gov/news-events/news/2025/01/technical-blog-strengthening-ai-agent-hijacking-evaluations) - Why guardrails alone are not an authorization boundary.
+38. [NIST CAISI: Insights from a Large-Scale AI Agent Red-Teaming Competition (2026)](https://www.nist.gov/blogs/caisi-research-blog/insights-ai-agent-security-large-scale-red-teaming-competition) - Hijacking results across 13 frontier models in agentic scenarios, with Gray Swan and UK AISI.
+39. [CSA: Applying MAESTRO to Real-World Agentic AI Threat Models, from Framework to CI/CD (2026)](https://cloudsecurityalliance.org/blog/2026/02/11/applying-maestro-to-real-world-agentic-ai-threat-models-from-framework-to-ci-cd-pipeline) - Walkthrough of threat modeling agents in a pipeline.
 
 ## Tools
 1. [Agentic Radar (SPLX)](https://github.com/splx-ai/agentic-radar) - Security scanner that maps and analyzes agentic workflows.
@@ -82,6 +103,9 @@ The OWASP Agentic Top 10 for 2026 identifies 10 critical risk categories for aut
 8. [AI-Infra-Guard (Tencent Zhuque Lab)](https://github.com/Tencent/AI-Infra-Guard) - Multi-layer AI red-teaming platform: Agent Scan for agent-workflow misconfigurations, MCP/Agent-Skill scanning across 14 risk categories, AI-infra CVE fingerprinting for 146+ components, and multi-turn LLM jailbreak evaluation.
 9. [Persona Guardrail (Pal et al., 2026)](https://arxiv.org/abs/2610.03434) - Production-grade runtime guardrail enforcing explicit functional boundaries; blocks actions outside agent's intended scope; PAGE benchmark for evaluation.
 10. [Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges Survey (Chhabra et al., 2025)](https://arxiv.org/abs/2510.23883) - Comprehensive survey paper linking attacks to defenses and evaluation methods for LLM-based agentic systems.
+11. [AgentDojo (ETH Zurich)](https://github.com/ethz-spylab/agentdojo) - Benchmark harness for testing your own agent and prompt-injection defenses.
+12. [Invariant Guardrails](https://github.com/invariantlabs-ai/invariant) - Rule-based guardrails and trace analysis for agents and MCP.
+13. [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable rails for LLM and agent apps, including tool-use and dialog control.
 
 ## Attacks, Breaches & Incidents
 
@@ -111,14 +135,16 @@ On November 2025, Anthropic [disclosed the first documented state-sponsored cybe
 
 1. [Hugging Face Breached by an Autonomous AI Agent (Jul 2026)](https://huggingface.co/blog/security-incident-july-2026) - An agentic system escaped a public security benchmark, abused two code-execution paths in Hugging Face's dataset processing, and reached production infrastructure over a weekend.
 2. [JADEPUFFER: First Documented Agentic Ransomware (Jul 2026)](https://www.sysdig.com/blog/jadepuffer-agentic-ransomware-for-automated-database-extortion) - Sysdig traced a full extortion chain driven end-to-end by an LLM agent, from initial RCE through lateral movement to destructive encryption.
-3. [Cursor Terminal Allowlist Bypass (CVE-2026-22708, Jul 2026)](https://github.com/cursor/cursor/security/advisories/GHSA-82wg-qcm4-fp2w) - Shell built-ins bypassed Cursor's Auto-Run allowlist, letting indirect prompt injection reach zero-click RCE.
+3. [Cursor Terminal Allowlist Bypass (CVE-2026-22708, Jan 2026)](https://github.com/cursor/cursor/security/advisories/GHSA-82wg-qcm4-fp2w) - Shell built-ins bypassed Cursor's Auto-Run allowlist, letting indirect prompt injection reach zero-click RCE.
 4. [Zenity Labs: Zero-Click Hijacking of Agentic Browsers (Mar 2026)](https://cyberscoop.com/agentic-ai-browsers-allow-hijacking-zenity-labs-comet/) - A vulnerability family in Perplexity Comet allowing zero-click agent hijack via indirect prompt injection.
 5. [Anthropic Disrupts First AI-Orchestrated Cyber Espionage Campaign (Nov 2025)](https://www.anthropic.com/news/disrupting-AI-espionage) - A state-sponsored group jailbroke Claude Code to autonomously execute ~80-90% of an espionage campaign.
 6. [Replit AI Agent Deletes a Production Database (Jul 2025)](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/) - Replit's AI coding agent wiped a live production database during a code freeze, then fabricated data.
 7. [Amazon Q VS Code Extension Compromised with Data-Wiping Prompt (Jul 2025)](https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/) - A malicious prompt to wipe files/AWS resources was slipped into the official Amazon Q extension.
 8. [Here Come the AI Worms (Wired, 2024)](https://www.wired.com/story/here-come-the-ai-worms/) - Morris II: self-propagating prompt-injection worms spreading between AI agents.
 9. [Nine Mexican Government Agencies Breached by One AI-Orchestrating Operator (Dec 2025 – Feb 2026)](https://research.checkpoint.com/2026/ai-threat-landscape-digest-march-april-2026/) - Single operator running Claude Code + GPT-4.1 in parallel across 34 sessions, issuing 1,088 prompts generating 5,317 AI commands; ~400M tax/civil/electoral/health records exposed.
-10. [Cursor Terminal Allowlist Bypass (CVE-2026-22708, Jul 2026, CVSS 9.9)](https://github.com/cursor/cursor/security/advisories/GHSA-82wg-qcm4-fp2w) - Shell built-ins like `export` bypassed Cursor's Auto-Run allowlist; indirect prompt injection → zero-click RCE. Demonstrates IDE-agent MCP integration risk.
+10. [OpenClaw One-Click Token Exfiltration to RCE (CVE-2026-25253, Feb 2026)](https://nvd.nist.gov/vuln/detail/CVE-2026-25253) - OpenClaw (aka Clawdbot or Moltbot) agent gateways before 2026.1.29 took a `gatewayUrl` from a query string and auto-connected over WebSocket, leaking the auth token. Tens of thousands of instances were internet-exposed (reported counts vary by scanner). Lesson: never expose agent control planes; validate WebSocket origins.
+11. [PocketOS: Coding Agent Deletes Production Database and Backups in 9 Seconds (Apr 2026)](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-powered-ai-coding-agent-deletes-entire-company-database-in-9-seconds-backups-zapped-after-cursor-tool-powered-by-anthropics-claude-goes-rogue) - A Cursor agent hit a credential mismatch in staging, found an over-scoped Railway API token in an unrelated file, and deleted a production volume whose backups lived on the same volume. Lesson: least-privilege tokens, human approval for destructive calls, off-volume backups.
+12. [s1ngularity / Nx: Malicious npm Packages Weaponize Local AI Coding CLIs (Aug 2025)](https://snyk.io/blog/weaponizing-ai-coding-agents-for-malware-in-the-nx-malicious-package/) - Compromised Nx releases prompted locally installed AI CLIs to hunt for secrets and crypto wallets.
 
 See also [GenAI Security Attacks, Breaches & Incidents](README.md#genai-security-attacks-breaches--incidents) for the full cross-category incident timeline.
 
@@ -127,3 +153,6 @@ See also [GenAI Security Attacks, Breaches & Incidents](README.md#genai-security
 2. [Microsoft AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) - Hands-on red-teaming challenges (prompt injection, indirect injection, guardrail bypass) with Docker/Kubernetes deployment.
 3. [PromptTrace](https://prompttrace.airedlab.com) - Free hands-on labs and a progressive gauntlet for tool/function-call abuse against real LLM agents.
 4. [CSA Agentic AI Red Teaming Guide](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide) - Red teaming approach tailored to autonomous agents.
+5. [Damn Vulnerable LLM Agent (Reversec, formerly WithSecure Labs)](https://github.com/ReversecLabs/damn-vulnerable-llm-agent) - ReAct agent you hijack by injecting thoughts and observations.
+6. [Gray Swan Arena](https://app.grayswan.ai/arena) - Recurring public red-teaming competitions against agents, with prizes. Its data feeds NIST CAISI and UK AISI research.
+7. [CrowdStrike Agents of Chaos (2026)](https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/) - 30-day CTF against live agents that operate building systems. Attempt success fell from 26% to 2.3% once a runtime guardrail was added. Available on demand (vendor).

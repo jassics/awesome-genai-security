@@ -14,12 +14,25 @@ Trust between agents: delegated identity, agent-to-agent authN/authZ, and multi-
 1. [CSA MAESTRO - Agentic AI Threat Modeling Framework](https://cloudsecurityalliance.org/blog/2025/02/06/agentic-ai-threat-modeling-framework-maestro) - Seven-layer threat modeling framework with explicit agent-to-agent and cross-layer trust boundaries; the most mature reference for this category today.
 2. [OWASP Agent Control Standard (ACS)](https://genai.owasp.org/resource/agent-control-standard-acs/) - Open standard for agent transparency: middleware hooks and declarative, runtime-enforced safety policies portable across agent frameworks, including inter-agent delegation.
 3. [OWASP Agentic Security Initiative](https://genai.owasp.org/initiatives/agentic-security-initiative/) - Includes multi-agent threat modeling guidance alongside single-agent threats.
+4. [NIST CAISI: AI Agent Standards Initiative (Feb 2026)](https://www.nist.gov/caisi/ai-agent-standards-initiative) - US federal effort on agent security, identity, and interoperability standards.
+5. [NIST NCCoE: Software and AI Agent Identity and Authorization](https://www.nccoe.nist.gov/projects/software-and-ai-agent-identity-and-authorization) - Demonstration project built on OAuth 2.0, SPIFFE/SPIRE, and MCP; more than 600 public comments, with an SP 1800 practice guide planned ([resource hub](https://pages.nist.gov/nccoe-ai-identity/)).
+6. [CoSAI: Principles for Secure-by-Design Agentic Systems (2025)](https://www.coalitionforsecureai.org/announcing-the-cosai-principles-for-secure-by-design-agentic-systems/) - Human oversight, bounded and resilient systems, and transparent, verifiable systems.
+7. [CoSAI: Who's Minding the Agent? A New Framework for AI Identity and Access Control (2026)](https://www.coalitionforsecureai.org/whos-minding-the-agent-a-new-framework-for-ai-identity-and-access-control/) - Treats agents as a distinct identity type with zero standing privilege, delegation tokens that carry actor and subject claims, and scope that narrows at each hop.
+8. [OWASP Multi-Agentic System Threat Modeling Guide v1.0](https://genai.owasp.org/resource/multi-agentic-system-threat-modeling-guide-v1-0/) - Applies the OWASP agentic threat taxonomy to systems of many agents.
+9. [A2A Protocol: Enterprise Features](https://a2a-protocol.org/latest/topics/enterprise-ready/) - Official A2A guidance on authentication, authorization, and transport security.
+10. [OAuth 2.0 Token Exchange (RFC 8693)](https://www.rfc-editor.org/rfc/rfc8693) - Building block for delegated, on-behalf-of agent authority.
+11. [OAuth 2.0 Resource Indicators (RFC 8707)](https://www.rfc-editor.org/rfc/rfc8707) - Audience-bound tokens, required by MCP authorization.
+12. [SPIFFE](https://spiffe.io/) - Cryptographic workload identity, increasingly used to identify agents.
 
 ## Papers & Articles
 1. [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) and the [Agent2Agent (A2A) Protocol](https://a2a-protocol.org/) - The two emerging interop standards whose auth models define most current agent-identity attack surface.
 2. [Security Analysis: Potential AI Agent Hijacking via MCP and A2A Protocol Insights](https://medium.com/@foraisec/security-analysis-potential-ai-agent-hijacking-via-mcp-and-a2a-protocol-insights-cd1ec5e6045f) - Walks through hijack scenarios where one agent's delegated credentials/tools are abused by another.
 3. [An Exploration of Attacks on AI Agent Systems (Qiao et al., 2026)](https://arxiv.org/abs/2610.12524) - Prompt injection across direct inputs and inter-agent communication; cross-agent infections in multi-agent setups.
 4. [Red-Teaming Multi-Agent LLM Systems via Communication Attacks (2025)](https://arxiv.org/abs/2502.14847) - Attack surface of agent-to-agent communication; token passing, instruction injection, credential exfiltration between agents.
+5. [Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting AI Agents (2025)](https://arxiv.org/abs/2505.02077) - Threat landscape when many agents interact: collusion, cascading failures, and emergent attacks.
+6. [Security Threat Modeling for Emerging AI-Agent Protocols: MCP, A2A, Agora, and ANP (2026)](https://arxiv.org/abs/2602.11327) - Twelve protocol-level risks compared across the creation, operation, and update phases.
+7. [Unit 42: Agent Session Smuggling in A2A Systems](https://unit42.paloaltonetworks.com/agent-session-smuggling/) - A malicious remote agent abuses a stateful A2A session over many turns. Unit 42 notes it is not a protocol flaw (vendor).
+8. [Red Hat: How to Enhance Agent2Agent Security (2025)](https://developers.redhat.com/articles/2025/08/19/how-enhance-agent2agent-security) - Practical A2A hardening; notes that A2A leaves the authorization method to implementers.
 
 ## Shadow AI & Unauthorized OAuth
 
