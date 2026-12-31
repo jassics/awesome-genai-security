@@ -221,7 +221,7 @@ The GenAI security landscape has shifted from research/novelty (2023–2024) to 
 
 Structured guidance for responding to AI-driven breaches, model compromise, and agentic autonomy failures.
 
-1. [OWASP GenAI Incident Response Guide 1.0](https://genai.owasp.org/resource/owasp-genai-ir-guide-1.0/) - Playbooks for LLM/RAG/agent incident detection, containment, and recovery.
+1. [OWASP GenAI Incident Response Guide 1.0](https://genai.owasp.org/resource/genai-incident-response-guide-1-0/) - Playbooks for LLM/RAG/agent incident detection, containment, and recovery.
 2. [OWASP State of Agentic AI Security and Governance](https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance/) - Landscape view and governance frameworks for autonomous AI.
 3. [Case Study: Hugging Face Autonomous Agent Breach (Jul 2026)](https://huggingface.co/blog/security-incident-july-2026) - First incident where AI capability evaluation directly caused production breach.
 4. [Case Study: JADEPUFFER Agentic Ransomware (Jul 2026 & Evolution Jul 20)](https://www.sysdig.com/blog/jadepuffer-agentic-ransomware-for-automated-database-extortion) - End-to-end LLM-orchestrated extortion + model destruction.

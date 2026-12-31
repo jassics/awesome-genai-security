@@ -103,8 +103,7 @@ See also [GenAI Security Attacks, Breaches & Incidents](README.md#genai-security
 3. [OWASP WrongSecrets](https://owasp.org/www-project-wrongsecrets/) - Includes an LLM/AI secrets-leakage challenge.
 4. [Huntr.com](https://huntr.com/) - World's first bug bounty platform for AI/ML.
 5. [HackAPrompt](https://www.aicrowd.com/challenges/hackaprompt-2023) - Prompt hacking competition.
-6. [Crucible by Dreadnode](https://crucible.dreadnode.io/) - AI/ML security challenges and CTFs.
-7. [AI Goat](https://github.com/dhammon/ai-goat) - Vulnerable LLM CTF built on AWS.
-8. [PortSwigger Web Security Academy: Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - Free official hands-on labs on exploiting LLM APIs, excessive agency, and prompt injection.
-9. [Vulnerable LLM apps (GitHub topic)](https://github.com/topics/vulnerable-llm) - Index of intentionally vulnerable LLM apps to practice on.
-10. [Certified AI/ML Pentester (C-AI/MLPen) Exam - The SecOps Group](https://pentestingexams.com/certifications/professional/certified-ai-ml-pentester/)
+6. [AI Goat](https://github.com/dhammon/ai-goat) - Vulnerable LLM CTF built on AWS.
+7. [PortSwigger Web Security Academy: Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - Free official hands-on labs on exploiting LLM APIs, excessive agency, and prompt injection.
+8. [Vulnerable LLM apps (GitHub topic)](https://github.com/topics/vulnerable-llm) - Index of intentionally vulnerable LLM apps to practice on.
+9. [Certified AI/ML Pentester (C-AI/MLPen) Exam - The SecOps Group](https://pentestingexams.com/certifications/professional/certified-ai-ml-pentester/)

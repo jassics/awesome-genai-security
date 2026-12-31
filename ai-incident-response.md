@@ -19,7 +19,7 @@ Structured playbooks for responding to AI-driven breaches, model compromise, age
 
 ## Standards & Frameworks
 
-1. [OWASP GenAI Incident Response Guide 1.0](https://genai.owasp.org/resource/owasp-genai-ir-guide-1.0/) - Detection, containment, recovery playbooks for LLM/RAG/agent incidents.
+1. [OWASP GenAI Incident Response Guide 1.0](https://genai.owasp.org/resource/genai-incident-response-guide-1-0/) - Detection, containment, recovery playbooks for LLM/RAG/agent incidents.
 2. [NIST AI Risk Management Framework (RMF) 1.0 — Govern Function](https://www.nist.gov/itl/ai-risk-management-framework) - AI governance, risk monitoring, and continuous improvement.
 3. [ISO/IEC 42001:2023 — AI Management System](https://www.iso.org/standard/81230.html) - Incident response, governance, and audit requirements for AI systems.
 4. [OWASP Agentic Security Initiative — Incident Handling](https://genai.owasp.org/initiatives/agentic-security-initiative/) - Multi-agent incident investigation and response.

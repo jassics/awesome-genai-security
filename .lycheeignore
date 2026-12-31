@@ -1,0 +1,9 @@
+# Single-page apps that return HTTP 404 to non-browser clients but render fine
+^https://atlas\.mitre\.org/studies
+# Badges
+^https://img\.shields\.io/
+^https://awesome\.re/
+# LinkedIn blocks automated requests
+^https://([a-z]+\.)?linkedin\.com/
+# Contributor profile credits (kept even if the account is renamed)
+^https://github\.com/K4r1it0$

@@ -41,6 +41,15 @@ Please keep it **high quality and relevant** — this is a curated list, not a l
 - Keep to the existing section structure; propose a new section in your PR if needed.
 - Add yourself to the **Contributors** section — you earned it.
 
+## Quality bar
+
+- **Primary sources first.** Link the standard, paper, advisory, or CVE/OSV record, not a summary of it.
+- **Label vendor content** with "(vendor)", and drafts or betas with "(draft)" or "(beta)".
+- **Incidents:** include the month and year, one line on the lesson, and a primary source where one exists. If reports disagree on figures (downloads, exposed hosts), give a range instead of the largest number.
+- **Verify papers.** For arXiv links, check that the ID resolves to the title you wrote.
+- **No AI-generated summaries passed off as sources**, and no link shorteners.
+- Links are checked on every pull request and weekly by the [link-check workflow](.github/workflows/link-check.yml). Fix or replace any link it reports as broken.
+
 ## Reporting issues
 
 Broken link, outdated resource, or a suggestion? Open an [issue](../../issues).
