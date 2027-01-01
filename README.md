@@ -215,6 +215,7 @@ The GenAI security landscape has shifted from research/novelty (2023–2024) to 
 11. [OWASP AI Exchange](https://owaspai.org/) - Openly licensed body of knowledge on AI security controls that feeds ISO and EU standards work.
 12. [OWASP AI Vulnerability Scoring System (AIVSS)](https://aivss.owasp.org/) - Draft scoring system that adds agentic amplification factors (autonomy, tool use, non-determinism) on top of CVSS.
 13. [OWASP AI Testing Guide](https://owasp.org/www-project-ai-testing-guide/) - Testing methodology for AI systems.
+14. [AI Agent Vendor Security Questionnaire](https://aiagentsearch.ai/ai-agent-security-questionnaire.html) - Free questionnaire for buyers reviewing AI agent vendors, in ten sections mapped to the NIST AI RMF, the OWASP Top 10 for LLM Applications, and the SOC 2 Trust Services Categories.
 
 ## AI Incident Response & Governance
 
