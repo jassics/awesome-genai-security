@@ -40,6 +40,7 @@ Model Context Protocol servers/clients: tool poisoning, auth, transport, and cre
 3. [ToolHive (StacklokLabs)](https://github.com/StacklokLabs/toolhive) - Runs MCP servers in locked-down containers with secrets management and network isolation.
 4. [mcp-context-protector (Trail of Bits)](https://github.com/trailofbits/mcp-context-protector) - Security wrapper that validates and sandboxes MCP server responses before they reach the LLM.
 5. [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Local-first security harness that intercepts tool calls before files change or network is contacted; scans MCP servers, skills, and plugins for supply-chain threats.
+6. [AI2ROOT MCP Server](https://github.com/AI2ROOT/ai2root-mcp) - Read-only CVE, CISA KEV, EPSS and patch-state lookup for AI-stack components in Claude, Cursor, VS Code and other MCP clients.
 
 ## Attacks, Breaches & Incidents
 
